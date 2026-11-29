@@ -1,3 +1,49 @@
 spring:
   application:
     name: backend-api
+
+  datasource:
+    url: ${DB_URL:jdbc:oracle:thin:@//localhost:1521/XEPDB1}
+    username: ${DB_USER:bigdata}
+    password: ${DB_PASSWORD:bigdata_local}
+    driver-class-name: oracle.jdbc.OracleDriver
+    hikari:
+      maximum-pool-size: 5
+      minimum-idle: 0
+      connection-timeout: 30000
+      initialization-fail-timeout: -1
+
+server:
+  port: 9090
+
+management:
+  health:
+    db:
+      enabled: false
+
+bigdata:
+  jobs-directory: runtime/jobs
+  datasets-directory: data
+  modules-directory: spark
+  java-command: java
+  allowed-origins:
+    - http://localhost:5173
+  jvm-options:
+    - -Dfile.encoding=UTF-8
+    - -Dstdout.encoding=UTF-8
+    - -Dstderr.encoding=UTF-8
+    - --add-opens=java.base/java.lang=ALL-UNNAMED
+    - --add-opens=java.base/java.lang.invoke=ALL-UNNAMED
+    - --add-opens=java.base/java.lang.reflect=ALL-UNNAMED
+    - --add-opens=java.base/java.io=ALL-UNNAMED
+    - --add-opens=java.base/java.net=ALL-UNNAMED
+    - --add-opens=java.base/java.nio=ALL-UNNAMED
+    - --add-opens=java.base/java.util=ALL-UNNAMED
+    - --add-opens=java.base/java.util.concurrent=ALL-UNNAMED
+    - --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED
+    - --add-opens=java.base/sun.nio.ch=ALL-UNNAMED
+    - --add-opens=java.base/sun.nio.cs=ALL-UNNAMED
+    - --add-opens=java.base/sun.security.action=ALL-UNNAMED
+    - --add-opens=java.base/sun.util.calendar=ALL-UNNAMED
+    - -Djdk.reflect.useDirectMethodHandle=false
+    - -Dio.netty.tryReflectionSetAccessible=true

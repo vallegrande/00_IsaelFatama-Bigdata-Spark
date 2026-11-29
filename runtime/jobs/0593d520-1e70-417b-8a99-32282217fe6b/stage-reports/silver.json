@@ -1,0 +1,24 @@
+{
+  "schemaVersion" : 1,
+  "runId" : "0593d520-1e70-417b-8a99-32282217fe6b",
+  "stage" : "SILVER",
+  "status" : "COMPLETED",
+  "startedAt" : "2026-11-29T22:26:10.674470600Z",
+  "completedAt" : "2026-11-29T22:26:12.305802300Z",
+  "durationMs" : 1631,
+  "sparkJobs" : 5,
+  "rows" : 21514,
+  "detail" : "21514 filas limpias en 5 tablas",
+  "metrics" : {
+    "totalRowsWritten" : 21514,
+    "formats" : [ "csv", "parquet" ],
+    "rowsByTable" : {
+      "semestres" : 6,
+      "cursos" : 9,
+      "estudiantes" : 119,
+      "notas" : 4265,
+      "asistencia" : 17115
+    },
+    "tableCount" : 5
+  }
+}

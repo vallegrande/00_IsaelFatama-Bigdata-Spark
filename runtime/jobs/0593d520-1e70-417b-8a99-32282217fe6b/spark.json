@@ -1,0 +1,9 @@
+{
+  "applicationId" : "local-1795991140463",
+  "applicationName" : "Vallegrande Spark · Rendimiento académico · 0593d520",
+  "master" : "local[*]",
+  "sparkVersion" : "4.1.2",
+  "defaultParallelism" : 12,
+  "uiUrl" : "http://127.0.0.1:4040",
+  "startedAt" : "2026-11-29T22:25:37.637Z"
+}
