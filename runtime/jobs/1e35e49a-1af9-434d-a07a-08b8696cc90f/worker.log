@@ -1,0 +1,3 @@
+Lectura desde Oracle termino con error: Define las variables de entorno: DB_URL, DB_USER, DB_PASSWORDjava.lang.IllegalStateException: Define las variables de entorno: DB_URL, DB_USER, DB_PASSWORD
+	at pe.edu.vallegrande.bigdata.spark.core.database.OracleConnection.fromEnvironment(OracleConnection.java:30)
+	at pe.edu.vallegrande.bigdata.job.lectura.LecturaOracleJob.main(LecturaOracleJob.java:38)
