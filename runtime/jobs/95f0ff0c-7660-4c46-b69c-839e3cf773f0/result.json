@@ -1,0 +1,45 @@
+{
+  "published" : true,
+  "rowsByTable" : {
+    "SEMESTRES" : 6,
+    "CURSOS" : 9,
+    "ESTUDIANTES" : 119,
+    "NOTAS" : 4265,
+    "ASISTENCIA" : 17115,
+    "RENDIMIENTO" : 1071,
+    "CURSOS_RESUMEN" : 9
+  },
+  "loads" : [ {
+    "table" : "SEMESTRES",
+    "inserted" : 0,
+    "updated" : 6
+  }, {
+    "table" : "CURSOS",
+    "inserted" : 0,
+    "updated" : 9
+  }, {
+    "table" : "ESTUDIANTES",
+    "inserted" : 0,
+    "updated" : 119
+  }, {
+    "table" : "NOTAS",
+    "inserted" : 0,
+    "updated" : 4265
+  }, {
+    "table" : "ASISTENCIA",
+    "inserted" : 0,
+    "updated" : 17115
+  }, {
+    "table" : "RENDIMIENTO",
+    "inserted" : 0,
+    "updated" : 1071
+  }, {
+    "table" : "CURSOS_RESUMEN",
+    "inserted" : 0,
+    "updated" : 9
+  } ],
+  "totalRows" : 22594,
+  "insertedRows" : 0,
+  "updatedRows" : 22594,
+  "durationMs" : 26211
+}

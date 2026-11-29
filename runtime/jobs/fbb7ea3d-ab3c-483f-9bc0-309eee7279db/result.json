@@ -1,0 +1,15 @@
+{
+  "published" : true,
+  "rowsByTable" : {
+    "SEMESTRES" : 6,
+    "CURSOS" : 9,
+    "ESTUDIANTES" : 120,
+    "NOTAS" : 4320,
+    "ASISTENCIA" : 17280,
+    "RENDIMIENTO" : 1071,
+    "CURSOS_RESUMEN" : 9
+  },
+  "totalRows" : 22815,
+  "outputFolder" : "oracle",
+  "durationMs" : 19230
+}

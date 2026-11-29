@@ -1,0 +1,18 @@
+Rendimiento académico · Spark 4.1.2 en local[*] · UI: http://127.0.0.1:4040
+[BRONZE] RUNNING - Spark lee las cinco tablas CSV del sistema de notas
+[BRONZE] COMPLETED - Filas leídas: semestres 6, cursos 9, estudiantes 123, notas 4331, asistencia 17290
+[VALIDATION] RUNNING - Tipos de datos, reglas de calidad, duplicados e integridad entre tablas
+[VALIDATION] COMPLETED - 21514 filas válidas y 245 observadas
+[QUARANTINE] RUNNING - Las filas observadas se guardan con su tabla, fila y motivo
+[QUARANTINE] COMPLETED - 245 filas en cuarentena
+[SILVER] RUNNING - Las filas válidas se guardan tipadas en CSV y Parquet
+[SILVER] COMPLETED - 21514 filas limpias en 5 tablas
+[QUALITY_GATE] RUNNING - Se comparan los rechazos de cada tabla con la tolerancia del job
+[QUALITY_GATE] COMPLETED - Publicado: las filas válidas pasan a Gold y las observadas quedan en cuarentena
+[GOLD] RUNNING - Joins entre tablas y agregaciones: promedios, condición, asistencia y orden de mérito
+[GOLD] COMPLETED - 1071 matrículas estudiante-curso con indicadores
+[EXPORT] RUNNING - Publicación de tablas Gold en CSV, Parquet y resumen JSON
+17:26:21 WARN  SparkStringUtils - Truncated the string representation of a plan since it was too large. This behavior can be adjusted by setting 'spark.sql.debug.maxToStringFields'.
+[EXPORT] COMPLETED - 15 archivos publicados
+Resultado: PUBLICADO · recibidas 21759 · válidas 21514 · rechazadas 245
+17:26:25 INFO  SparkUI - Stopped Spark web UI at http://127.0.0.1:4040

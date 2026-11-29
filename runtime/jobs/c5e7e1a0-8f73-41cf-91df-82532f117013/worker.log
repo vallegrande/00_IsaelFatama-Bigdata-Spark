@@ -1,0 +1,4 @@
+Carga a Oracle termino con error: Define las variables de entorno: DB_URL, DB_USER, DB_PASSWORD
+java.lang.IllegalStateException: Define las variables de entorno: DB_URL, DB_USER, DB_PASSWORD
+	at pe.edu.vallegrande.bigdata.spark.core.database.OracleConnection.fromEnvironment(OracleConnection.java:30)
+	at pe.edu.vallegrande.bigdata.job.carga.CargaOracleJob.main(CargaOracleJob.java:36)

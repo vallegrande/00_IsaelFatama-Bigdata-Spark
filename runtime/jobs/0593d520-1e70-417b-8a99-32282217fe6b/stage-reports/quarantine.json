@@ -1,0 +1,24 @@
+{
+  "schemaVersion" : 1,
+  "runId" : "0593d520-1e70-417b-8a99-32282217fe6b",
+  "stage" : "QUARANTINE",
+  "status" : "COMPLETED",
+  "startedAt" : "2026-11-29T22:26:07.952684Z",
+  "completedAt" : "2026-11-29T22:26:10.664898Z",
+  "durationMs" : 2709,
+  "sparkJobs" : 1,
+  "rows" : 245,
+  "detail" : "245 filas en cuarentena",
+  "metrics" : {
+    "formats" : [ "csv", "parquet" ],
+    "outputTable" : "rechazados",
+    "rowsByTable" : {
+      "semestres" : 0,
+      "cursos" : 0,
+      "estudiantes" : 4,
+      "notas" : 66,
+      "asistencia" : 175
+    },
+    "rejectedRows" : 245
+  }
+}
